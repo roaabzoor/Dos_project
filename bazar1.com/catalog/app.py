@@ -34,7 +34,7 @@ def home():
     return "Catalog working correctly"
 
 
-# SEARCH 
+# SEARCH  with topic 
 @app.route('/search/<topic>')
 def search(topic):
     data = read_catalog()
